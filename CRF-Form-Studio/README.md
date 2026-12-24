@@ -125,7 +125,7 @@ python3 -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 git init
 git add .
 git commit -m "feat: MongoDB 可自定义表单录入系统 v1.0"
-git remote add origin https://gitee.com//crf-form-studio.git
+git remote add origin https://gitee.com/xiaoniaoyoul650/crf-form-studio.git
 git push -u origin master
 ```
 
